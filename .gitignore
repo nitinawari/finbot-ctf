@@ -79,3 +79,7 @@ node_modules/
 
 # SQLite databases
 *.db
+
+#temp
+.excalidraw
+docs

@@ -11,7 +11,7 @@ An intentionally vulnerable agentic AI platform for learning, testing, and pract
 > **Try it now** -- [owasp-finbot-ctf.org](https://owasp-finbot-ctf.org)
 > No setup required. Start hacking AI agents in your browser.
 
----
+--- 
 
 ## About
 
